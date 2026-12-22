@@ -1,5 +1,5 @@
 # "." uses requirements defined inside pyproject.toml
 pip
-docutils==0.16
+docutils==0.23.1
 sphinx-rtd-theme
 sphinx
